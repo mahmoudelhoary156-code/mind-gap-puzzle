@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <title>Master Number Puzzle</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-wrapper">
+        <div class="stats-bar">
+            <div class="stat-item">Moves: <span id="moves">0</span></div>
+            <div class="stat-item">Hints: <span id="hints">3</span></div>
+        </div>
+
+        <div class="difficulty-modes">
+            <button onclick="changeDifficulty(3)" id="btn-3">Easy</button>
+            <button onclick="changeDifficulty(4)" id="btn-4" class="active">Medium</button>
+            <button onclick="changeDifficulty(5)" id="btn-5">Hard</button>
+        </div>
+        
+        <div id="puzzle-board" class="board size-4"></div>
+
+        <div class="action-buttons">
+            <button class="btn-reset" onclick="initGame()">Restart</button>
+            <button class="btn-hint" onclick="useSmartHint()">Smart Hint ✨</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
